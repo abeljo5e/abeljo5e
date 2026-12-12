@@ -1,70 +1,61 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=DA0000&width=435&lines=Hi+there+;I+am+Abel+Jose+Saji;Studying+in+SJCET+PALAI;CSE+firstyear" alt="Typing SVG" /></a>
+# Building useful software, one project at a time
 
+I'm a BTech student at **St. Joseph's College of Engineering and Technology, Palai**, interested in software development, backend engineering, and practical AI applications.
 
-**abeljo5e/abeljo5e** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I learn by building projects, collaborating with teams, and improving my fundamentals. I'm currently focused on becoming a stronger full-stack developer and writing cleaner, more reliable code.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently pursuing btech in sjcet palai
-- 🌱 I’m currently learning python and c 
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- Building full-stack applications with **React** and **FastAPI**.
+- Learning backend development, REST APIs, databases, and software design.
+- Strengthening programming fundamentals and problem-solving.
+- Collaborating on team projects and learning a better Git/GitHub workflow.
 
+## Technologies
 
+These are tools and technologies I've used or am currently learning—not claims of expert-level proficiency.
 
+**Languages**
+- Python · C · Java · JavaScript · TypeScript
 
+**Web and backend**
+- React · HTML · CSS · Tailwind CSS
+- FastAPI · Flask · REST APIs
 
+**Databases and tools**
+- MySQL · PostgreSQL · SQLite
+- Git · GitHub · VS Code · Docker
 
-### Connect with Me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](mylink)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](link)
-[![FreeCodeCamp](https://img.shields.io/badge/FreeCodeCamp-006400?style=for-the-badge&logo=freecodecamp&logoColor=white)](linkj)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](link)
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](link)
-[![HackerEarth](https://img.shields.io/badge/HackerEarth-323754?style=for-the-badge&logo=hackerearth&logoColor=white)](link)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-0F9D58?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](link)
-[![Monkeytype](https://img.shields.io/badge/Monkeytype-FECC00?style=for-the-badge&logo=monkeytype&logoColor=black)](link)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](link)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](link)
-[![µLearn](https://img.shields.io/badge/muLearn-6C63F?style=for-the-badge&logo=mulearn&logoColor=white)](link)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](link)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](link)
-[![Devpost](https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost)](link) 
+## Featured projects
 
+### [Brightloop — Subscription Management System](https://github.com/abeljo5e/make_a_ton_submanagement)
+A team-built subscription platform covering products, plans, subscriptions, billing, invoices, payments, and reporting.
 
+**Stack:** React, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Docker.
 
+### [Personal Portfolio Website](https://github.com/abeljo5e/ABEL-JOSE-PORTFOLIO_WEBSITE)
+A personal portfolio website built with HTML, CSS, and JavaScript.
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,godot,py,neovim,blender,bash,git" />
-  </a>
-</p>
+### [Facial Attendance System](https://github.com/abeljo5e/facial-attendance-system)
+A browser-based facial attendance project with a deployed preview.
 
-<p align="center">
-  </br>
-  
-  <a href="https://git.io/streak-stats">
-    <img src=https://streak-stats.demolab.com/?user=abeljo5e&&theme=tokyonight&&hide_border=true&card_width=495>
-  </a>
-   
-  </br>
-  </br>
-<!--
- <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src=https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=abeljo5e&hide_border=true&langs_count=5&show_icons=true&card_width=495&theme=tokyonight&hide=javascript,html,css>
-  -->
-  
-  </br>
-  </br>
+[Open live preview](https://abhinavaby.github.io/facial-attendance-system/)
 
-<!--
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src=https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=abeljo5e&hide_border=true&show_icons=true&theme=nord&card_width=495 />
-  </a>
--->
+### [Pokémon Fetching API](https://github.com/abeljo5e/Pokemon-fetching-API)
+A small web project that retrieves and displays Pokémon data using an API.
 
-</p>
+## What I'm improving
+
+- Data structures and algorithms
+- Python and Java programming
+- Backend engineering and API design
+- Database design and SQL
+- Testing, documentation, and collaborative development
+
+## Connect
+
+- **GitHub:** [@abeljo5e](https://github.com/abeljo5e)
+
+---
+
+*Always learning. Always building. Open to collaborating on meaningful projects.*
